@@ -1,0 +1,18 @@
+{
+  "goals": {
+    "Yield": {"goal": "maximize", "low": 70, "target": 90, "weight": 1},
+    "Impurity": {"goal": "minimize", "target": 0.5, "high": 2.0, "weight": 1, "critical": true}
+  },
+  "scheme": "distance",
+  "bounds": "clip",
+  "monte_carlo": {
+    "n": 10000,
+    "seed": 1,
+    "residual_noise": true,
+    "distributions": {
+      "Temperature": {"type": "normal", "sd": 1.5},
+      "Time": {"type": "triangular", "half_width": 2.0},
+      "Catalyst": {"type": "uniform", "half_width": 0.05}
+    }
+  }
+}

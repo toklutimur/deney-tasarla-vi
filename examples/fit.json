@@ -1,0 +1,13 @@
+{
+  "factors": [
+    {"name": "Temperature", "low": 40, "high": 80},
+    {"name": "Time", "low": 10, "high": 50},
+    {"name": "Catalyst", "low": 1, "high": 3}
+  ],
+  "responses": ["Yield", "Impurity"],
+  "model": "quadratic",
+  "method": "mlr",
+  "cv": "kfold",
+  "cv_groups": 7,
+  "refine": true
+}

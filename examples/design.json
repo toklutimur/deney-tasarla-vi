@@ -1,0 +1,15 @@
+{
+  "factors": [
+    {"name": "Temperature", "low": 40, "high": 80},
+    {"name": "Time", "low": 10, "high": 50},
+    {"name": "Catalyst", "low": 1, "high": 3}
+  ],
+  "design": {
+    "type": "ccd",
+    "variant": "ccf",
+    "center_points": 3,
+    "model": "quadratic",
+    "randomize": true,
+    "seed": 2026
+  }
+}

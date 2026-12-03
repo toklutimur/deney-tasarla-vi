@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doe"
+version = "2.0.0"
+description = "Deney Tasarla Vi (Design Your Experiment Vi): Design-of-Experiments toolkit and desktop app - designs, MLR/PLS fitting, desirability optimisation"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Fırat Tekmanlı", email = "toklutimur@gmail.com"}]
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.11"]
+
+[project.urls]
+Homepage = "https://github.com/toklutimur/deney-tasarla-vi"
+Author = "https://github.com/toklutimur"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+gui = ["PySide6>=6.6", "matplotlib>=3.8", "openpyxl>=3.1"]
+build = ["pyinstaller>=6.0", "Pillow>=10"]
+
+[project.scripts]
+doe = "doe.cli:main"
+
+[project.gui-scripts]
+deney-tasarla-vi = "doe_gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["doe*", "doe_gui*"]
+
+[tool.setuptools.package-data]
+"doe.design" = ["ff_table.json"]
+"doe_gui" = ["assets/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
